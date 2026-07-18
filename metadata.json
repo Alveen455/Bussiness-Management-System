@@ -1,0 +1,6 @@
+{
+  "name": "Asan ERP",
+  "description": "The easiest, most intuitive ERP & Business Management System for small and medium businesses in Pakistan. Managing Sales, Inventory, Accounts, Purchases, Banking, HR, and AI insights in PKR.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
